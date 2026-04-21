@@ -1,4 +1,4 @@
-# PORTUGUESE
+# PORTUGUÊS
 
 ## Olá, eu sou o DevZardo 👋
 
@@ -43,8 +43,8 @@ Stacks principais: HTML, CSS, JavaScript e Python.
 ⭐ Obrigado por visitar meu perfil!  
 Fique à vontade para explorar meus projetos e acompanhar minha evolução.
 
----
-
+<br>
+<br>
 
 # ENGLISH
 
