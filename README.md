@@ -1,16 +1,42 @@
-## Hi there 👋
+# Olá, eu sou o DevZardo 👋
 
-<!--
-**DevZardo/DevZardo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor Full Stack Júnior, focado em construir soluções web práticas e funcionais.  
+Stacks principais: HTML, CSS, JavaScript e Python.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Sobre mim
+
+- Desenvolvedor em evolução contínua, com foco em projetos reais;
+- Interesse em desenvolvimento web e mobile full stack;
+- Busco oportunidades para aplicar boas práticas e crescer tecnicamente.
+
+---
+
+## 🛠️ Stack principal
+
+- **Front-end:** HTML, CSS, JavaScript
+- **Back-end:** Python
+- **Banco de dados:** SQL
+- **Ferramentas:** Git, GitHub, VSCode e MySQL
+
+---
+
+## 📚 Atualmente estudando
+
+- Python para previsões, análise de dados, criação de sites e sistemas e automação de tarefas;
+- Desenvolvimento C# para desenvolvimento de jogos e apps;
+- Aprimoramento em JavaScript e Python.
+
+---
+
+## 📫 Contato
+
+- **LinkedIn:** https://www.linkedin.com/in/gabriel-zardo-a9193532b/
+- **Email:** gabriel-zardo@hotmail.com
+- Instagram: @zardo_0811 (futuramente será criado um instagram profissional voltado para os projetos)
+
+---
+
+⭐ Obrigado por visitar meu perfil!  
+Fique à vontade para explorar meus projetos e acompanhar minha evolução.
