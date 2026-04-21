@@ -27,7 +27,7 @@ Stacks principais: HTML, CSS, JavaScript e Python.
 ## 📚 Atualmente estudando
 
 - Python para previsões, análise de dados, criação de sites e sistemas e automação de tarefas;
-- Desenvolvimento C# para desenvolvimento de jogos e apps;
+- C# para desenvolvimento de jogos e apps;
 - Aprimoramento em JavaScript e Python.
 
 ---
@@ -75,7 +75,7 @@ Main stack: HTML, CSS, JavaScript, and Python.
 ## 📚 Currently studying
 
 - Python for forecasting, data analysis, website and system development, and task automation;
-- C# development for game and app development;
+- C# for game and app development;
 - Improving my JavaScript and Python skills.
 
 ---
