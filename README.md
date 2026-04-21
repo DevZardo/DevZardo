@@ -1,4 +1,9 @@
-# Olá, eu sou o DevZardo 👋
+
+
+
+#PORTUGUESE
+
+## Olá, eu sou o DevZardo 👋
 
 Desenvolvedor Full Stack Júnior, focado em construir soluções web práticas e funcionais.  
 Stacks principais: HTML, CSS, JavaScript e Python.
@@ -45,7 +50,8 @@ Fique à vontade para explorar meus projetos e acompanhar minha evolução.
 
 
 # ENGLISH
-# Hi, I’m DevZardo 👋
+
+## Hi, I’m DevZardo 👋
 
 Junior Full Stack Developer focused on building practical and functional web solutions.  
 Main stack: HTML, CSS, JavaScript, and Python.
